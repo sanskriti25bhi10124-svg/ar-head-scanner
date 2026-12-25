@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AR Head Scanner</title>
+  <script type="module" crossorigin src="/ar-head-scanner/assets/index-_S8I-hXV.js"></script>
+  <link rel="stylesheet" crossorigin href="/ar-head-scanner/assets/index-Bo7pXhm1.css">
+</head>
+<body>
+  <video id="cam" autoplay muted playsinline></video>
+  <div id="shade"></div>
+  <canvas id="view"></canvas>
+  <label id="slicer">Slice
+    <input id="slider" type="range" min="0" max="100" value="0">
+  </label>
+  <div id="hud">
+    <pre id="readout">Starting…</pre>
+    <button id="reset">Reset</button>
+    <button id="mute">Sound on</button>
+  </div>
+  <p id="status">Allow camera access to begin.</p>
+  <p id="help">M manual mode · drag move · Shift+drag or arrows rotate · wheel or +/- size · [ ] slice · W window · Ctrl+drag draw · Esc close · H hold · L labels · N sound · R reset</p>
+  <p id="disclaimer">Educational visualisation, not a medical scan</p>
+</body>
+</html>
